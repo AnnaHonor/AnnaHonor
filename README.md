@@ -1,16 +1,24 @@
-## Hi there 👋
+# Site do Coletivo CeinCena
 
-<!--
-**AnnaHonor/AnnaHonor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎭 Sobre o projeto
+Este repositório contém o código do **[CeinCena](https://ceincena.com/)**, site oficial do coletivo de teatro.  
+O objetivo do projeto é **tornar o coletivo mais profissional**, criando uma presença digital que apresente nossos trabalhos, valores e produções artísticas.
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias utilizadas
+- HTML, CSS e JavaScript
+- Hospedagem na web
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Funcionalidades
+- Apresentação do coletivo e de seus valores
+- Divulgação de espetáculos e projetos
+- Canal de contato com o público
+- Layout responsivo e em constante atualização
+
+## 📈 Status
+🚧 O site já está publicado, mas permanece em **processo contínuo de melhorias**, tanto na parte técnica quanto no design.
+
+## 📫 Acesse o site
+👉 [ceincena.com](https://ceincena.com/)
+
+## 🤝 Contribuições
+Sugestões e ideias de melhoria são sempre bem-vindas!
